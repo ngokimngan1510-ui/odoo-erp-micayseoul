@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Tree -->
+    <record id="view_pos_payment_provider_tree" model="ir.ui.view">
+        <field name="name">pos.payment.provider.tree</field>
+        <field name="model">pos.payment.provider</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="provider_type"/>
+                <field name="bank_code"/>
+                <field name="bank_account"/>
+                <field name="active"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Form -->
+    <record id="view_pos_payment_provider_form" model="ir.ui.view">
+        <field name="name">pos.payment.provider.form</field>
+        <field name="model">pos.payment.provider</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="provider_type"/>
+                            <field name="active"/>
+                        </group>
+
+                        <group string="SePay Configuration">
+                            <field name="api_key" password="True"/>
+                            <field name="webhook_secret"/>
+                        </group>
+                    </group>
+
+                    <group string="Bank Information">
+
+                        <field name="bank_code"/>
+
+                        <field name="bank_account"/>
+
+                        <field name="account_name"/>
+
+                    </group>
+
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="action_pos_payment_provider"
+            model="ir.actions.act_window">
+
+        <field name="name">Payment Providers</field>
+
+        <field name="res_model">pos.payment.provider</field>
+
+        <field name="view_mode">tree,form</field>
+
+    </record>
+
+</odoo>

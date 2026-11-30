@@ -1,0 +1,15 @@
+<odoo>
+
+    <record id="seq_pos_payment_transaction"
+            model="ir.sequence">
+
+        <field name="name">POS Payment Transaction</field>
+
+        <field name="code">pos.payment.transaction</field>
+
+        <field name="prefix">HD</field>
+
+        <field name="padding">6</field>
+    </record>
+
+</odoo>

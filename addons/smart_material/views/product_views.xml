@@ -1,0 +1,21 @@
+<odoo>
+
+    <record id="product_template_form_material" model="ir.ui.view">
+        <field name="name">product.template.material.form</field>
+        <field name="model">product.template</field>
+
+        <field name="inherit_id"
+               ref="product.product_template_only_form_view"/>
+
+        <field name="arch" type="xml">
+
+            <xpath expr="//sheet//group/group" position="inside">
+
+                <field name="minimum_qty"/>
+            </xpath>
+
+        </field>
+
+    </record>
+
+</odoo>

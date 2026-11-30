@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Tree -->
+    <record id="view_pos_payment_transaction_tree"
+            model="ir.ui.view">
+
+        <field name="name">pos.payment.transaction.tree</field>
+
+        <field name="model">pos.payment.transaction</field>
+
+        <field name="arch" type="xml">
+
+            <tree>
+
+                <field name="transaction_code"/>
+
+                <field name="provider_id"/>
+
+                <field name="amount"/>
+
+                <field name="status" widget="badge"/>
+
+                <field name="paid_time"/>
+                <field name="email_sent" widget="boolean_toggle"/>
+
+            </tree>
+
+        </field>
+
+    </record>
+
+    <!-- Form -->
+    <record id="view_pos_payment_transaction_form"
+            model="ir.ui.view">
+
+        <field name="name">pos.payment.transaction.form</field>
+
+        <field name="model">pos.payment.transaction</field>
+
+        <field name="arch" type="xml">
+
+            <form>
+                <header>
+                    <button name="action_send_email_again"
+                            type="object"
+                            string="Gửi lại email"
+                            class="btn-primary"
+                            invisible="status != 'success' or not order_id"/>
+                </header>
+
+                <sheet>
+
+                    <group>
+
+                        <group>
+
+                            <field name="transaction_code" readonly="1"/>
+
+                            <field name="provider_id"/>
+
+                            <field name="order_id"/>
+
+                            <field name="customer_id"/>
+
+                            <field name="customer_email"/>
+
+                        </group>
+
+                        <group>
+
+                            <field name="amount"/>
+
+                            <field name="status"
+                                   widget="statusbar"
+                                   statusbar_visible="draft,pending,success,failed,cancel"/>
+
+                            <field name="reference"/>
+
+                            <field name="paid_time" readonly="1"/>
+                            <field name="email_sent" readonly="1"/>
+                            <field name="email_sent_time" readonly="1"/>
+                            <field name="email_error" readonly="1"/>
+
+                        </group>
+
+                    </group>
+
+                    <notebook>
+
+                        <page string="QR">
+
+                            <group>
+
+                                <field name="qr_image"
+                                       widget="image"
+                                       readonly="1"/>
+
+                                <field name="qr_content"
+                                       widget="text"
+                                       readonly="1"/>
+
+                            </group>
+
+                        </page>
+
+                        <page string="Provider Response">
+
+                            <field name="provider_response"
+                                   widget="text"
+                                   readonly="1"/>
+
+                        </page>
+
+                    </notebook>
+
+                </sheet>
+
+            </form>
+
+        </field>
+
+    </record>
+
+    <!-- Action -->
+    <record id="action_pos_payment_transaction"
+            model="ir.actions.act_window">
+
+        <field name="name">Payment Transactions</field>
+
+        <field name="res_model">pos.payment.transaction</field>
+
+        <field name="view_mode">tree,form</field>
+
+    </record>
+
+</odoo>

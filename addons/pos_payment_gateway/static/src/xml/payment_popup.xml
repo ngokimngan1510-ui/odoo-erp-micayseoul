@@ -1,0 +1,19 @@
+<t t-name="pos_payment_gateway.QRPaymentPopup"
+   t-inherit-mode="primary">
+
+    <div class="popup">
+
+        <h3>Quét mã QR để thanh toán</h3>
+
+        <img t-att-src="props.qr"
+             style="width:250px"/>
+
+        <div>
+            <strong><t t-esc="props.reference"/></strong>
+        </div>
+
+        
+
+    </div>
+
+</t>

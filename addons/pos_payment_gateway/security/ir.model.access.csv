@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_pos_payment_provider,pos.payment.provider,model_pos_payment_provider,,1,1,1,1
+access_pos_payment_transaction,pos.payment.transaction,model_pos_payment_transaction,,1,1,1,1

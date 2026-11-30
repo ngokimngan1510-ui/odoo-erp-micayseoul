@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+<menuitem id="menu_pos_payment_gateway_root" name="Payment Gateway" parent="point_of_sale.menu_point_root" sequence="90"/>
+<menuitem id="menu_pos_payment_provider" name="Providers" parent="menu_pos_payment_gateway_root" action="action_pos_payment_provider" sequence="1"/>
+<menuitem id="menu_pos_payment_transaction" name="Transactions" parent="menu_pos_payment_gateway_root" action="action_pos_payment_transaction" sequence="2"/>
+</odoo>
+

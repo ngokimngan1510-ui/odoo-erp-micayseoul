@@ -1,0 +1,27 @@
+.receipt-header{
+
+    text-align:center;
+
+}
+
+.receipt-header img{
+
+    width:70px;
+
+    margin-bottom:8px;
+
+}
+
+.receipt-header h2{
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+.receipt-header div{
+
+    font-size:14px;
+
+}

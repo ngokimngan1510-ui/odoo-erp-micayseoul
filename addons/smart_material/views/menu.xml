@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <menuitem id="menu_smart_material_root" name="Smart Material" sequence="10"/>
+
+    <menuitem id="menu_material_history"
+              name="LỊCH SỬ TIÊU THỤ"
+              parent="menu_smart_material_root"
+              action="action_material_history"
+              sequence="1"/>
+    <menuitem id="menu_material_alert"
+              name="CẢNH BÁO TỒN KHO"
+              parent="menu_smart_material_root"
+              action="action_material_alert"
+              sequence="30"/>
+
+    <menuitem id="menu_material_loss"
+              name="KIỂM KHO"
+              parent="menu_smart_material_root"
+              action="action_material_loss_open_wizard"
+              sequence="2"/>
+
+    <menuitem id="menu_material_loss_history"
+              name="LỊCH SỬ KIỂM KHO"
+              parent="menu_smart_material_root"
+              action="action_material_loss"
+              sequence="3"/>
+
+    <menuitem id="menu_material_loss_report"
+              name="BÁO CÁO HAO HỤT"
+              parent="menu_smart_material_root"
+              action="action_material_loss_report"
+              sequence="4"/>
+
+
+</odoo>

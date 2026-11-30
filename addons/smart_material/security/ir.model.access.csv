@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+
+access_smart_material_history,access.smart.material.history,model_smart_material_history,,1,1,1,1
+access_smart_material_loss,access.smart.material.loss,model_smart_material_loss,,1,1,1,1
+access_material_alert,access.material.alert,model_material_alert,base.group_user,1,1,1,1
+access_smart_material_loss_line,access.smart.material.loss.line,model_smart_material_loss_line,,1,1,1,1
+access_smart_material_loss_open_wizard,access.smart.material.loss.open.wizard,model_smart_material_loss_open_wizard,base.group_user,1,1,1,1

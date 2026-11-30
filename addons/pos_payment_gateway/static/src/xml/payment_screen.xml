@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<templates xml:space="preserve">
+
+    <t
+        t-name="pos_payment_gateway.PaymentScreenButtons"
+        t-inherit="point_of_sale.PaymentScreenButtons"
+        t-inherit-mode="extension">
+
+        <xpath expr="//div[contains(@class,'payment-buttons')]"
+               position="inside">
+
+            <button
+                class="button btn btn-primary py-3"
+                t-on-click="createQRPayment">
+
+                <i class="fa fa-qrcode me-2"/>
+
+                QR Payment
+
+            </button>
+
+        </xpath>
+
+    </t>
+
+</templates>
