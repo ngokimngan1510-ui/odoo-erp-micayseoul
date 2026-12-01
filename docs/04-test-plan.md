@@ -28,7 +28,7 @@ Record before execution:
 | TC-05 | Material usage | Complete the relevant business event | Material usage is recorded according to implemented logic | Pass |
 | TC-06 | Stocktaking | Enter a physical count different from recorded stock | System shows a variance or supports discrepancy review | Pass |
 | TC-07 | Loss tracking | Create a test loss/variance record | Record saves and can be retrieved by authorized user | Pass |
-| TC-08 | Low-stock rule | Set a test product below a configured threshold | Expected warning/reordering behavior appears, if configured | Not run |
+| TC-08 | Low-stock rule | Set a test product below a configured threshold | Expected warning/reordering behavior appears, if configured | Pass |
 | TC-09 | Payment pending | Start a test payment | Pending state is displayed or recorded as designed | Pass |
 | TC-10 | Payment success | Simulate or execute an authorized sandbox success response | Payment status changes only after valid confirmation | Pass |
 | TC-11 | Payment failure | Simulate a failed or rejected payment | Failed status is handled without falsely marking order paid | Pass |
