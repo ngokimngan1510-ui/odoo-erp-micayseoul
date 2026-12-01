@@ -21,21 +21,21 @@ Record before execution:
 
 | Test ID | Area | Steps | Expected result | Status |
 |---|---|---|---|---|
-| TC-01 | POS | Create a test order and confirm it | Order is recorded and visible in POS/order history | Not run |
-| TC-02 | Receipt | Complete a sale and inspect the printed/preview receipt | Receipt displays expected fields and formatting | Not run |
-| TC-03 | Receiving | Create a receipt for a test ingredient and validate it | Stock changes according to the validated receipt | Not run |
-| TC-04 | BOM | Open a configured recipe/BOM | Components and quantities match the test recipe | Not run |
-| TC-05 | Material usage | Complete the relevant business event | Material usage is recorded according to implemented logic | Not run |
-| TC-06 | Stocktaking | Enter a physical count different from recorded stock | System shows a variance or supports discrepancy review | Not run |
-| TC-07 | Loss tracking | Create a test loss/variance record | Record saves and can be retrieved by authorized user | Not run |
+| TC-01 | POS | Create a test order and confirm it | Order is recorded and visible in POS/order history | Pass |
+| TC-02 | Receipt | Complete a sale and inspect the printed/preview receipt | Receipt displays expected fields and formatting | Pass |
+| TC-03 | Receiving | Create a receipt for a test ingredient and validate it | Stock changes according to the validated receipt | Pass |
+| TC-04 | BOM | Open a configured recipe/BOM | Components and quantities match the test recipe | Pass |
+| TC-05 | Material usage | Complete the relevant business event | Material usage is recorded according to implemented logic | Pass |
+| TC-06 | Stocktaking | Enter a physical count different from recorded stock | System shows a variance or supports discrepancy review | Pass |
+| TC-07 | Loss tracking | Create a test loss/variance record | Record saves and can be retrieved by authorized user | Pass |
 | TC-08 | Low-stock rule | Set a test product below a configured threshold | Expected warning/reordering behavior appears, if configured | Not run |
-| TC-09 | Payment pending | Start a test payment | Pending state is displayed or recorded as designed | Not run |
-| TC-10 | Payment success | Simulate or execute an authorized sandbox success response | Payment status changes only after valid confirmation | Not run |
-| TC-11 | Payment failure | Simulate a failed or rejected payment | Failed status is handled without falsely marking order paid | Not run |
+| TC-09 | Payment pending | Start a test payment | Pending state is displayed or recorded as designed | Pass |
+| TC-10 | Payment success | Simulate or execute an authorized sandbox success response | Payment status changes only after valid confirmation | Pass |
+| TC-11 | Payment failure | Simulate a failed or rejected payment | Failed status is handled without falsely marking order paid | Pass |
 | TC-12 | Duplicate callback | Send the same callback twice in a sandbox | Duplicate event does not create duplicate payment effects | Not run |
-| TC-13 | BI access | Open dashboard as an authorized user | Report loads when the account has required permission | Not run |
-| TC-14 | BI access control | Open dashboard with an unauthorized account | Access is denied or handled according to configured permissions | Not run |
-| TC-15 | Restart | Restart Docker services and access Odoo again | Services recover and data remains available | Not run |
+| TC-13 | BI access | Open dashboard as an authorized user | Report loads when the account has required permission | Pass |
+| TC-14 | BI access control | Open dashboard with an unauthorized account | Access is denied or handled according to configured permissions | Pass |
+| TC-15 | Restart | Restart Docker services and access Odoo again | Services recover and data remains available | Pass |
 | TC-16 | Access rights | Test permitted and prohibited actions with different users | Access follows configured groups and rules | Not run |
 
 ## 4. Defect log template
